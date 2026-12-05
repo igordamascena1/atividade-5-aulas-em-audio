@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Aulas em áudio</string>
+    <string name="toolbar_title">Aulas em áudio</string>
+    <string name="choose_lesson">Escolha uma aula</string>
+    <string name="lesson_services_title">Como funcionam os serviços?</string>
+    <string name="lesson_broadcast_title">Como funcionam os receptores de transmissão?</string>
+    <string name="lesson_services_full">Como funcionam os serviços no Android</string>
+    <string name="lesson_broadcast_full">Como funcionam os receptores de transmissão no Android</string>
+    <string name="duration_services">13:55</string>
+    <string name="duration_broadcast">06:09</string>
+    <string name="playing">Em reprodução</string>
+    <string name="preparing_playback">Preparando reprodução</string>
+    <string name="play">Reproduzir</string>
+    <string name="stop">Encerrar</string>
+    <string name="headphones_logo_description">Logotipo de fones de ouvido</string>
+    <string name="zero_time">00:00</string>
+    <string name="time_separator">" de "</string>
+    <string name="playback_channel">Reprodu??o de aulas</string>
+    <string name="playback_channel_description">Mostra a aula que est? sendo reproduzida.</string>
+    <string name="notification_playing">Reproduzindo: %1$s</string>
+    <string name="playback_open_error">N?o foi poss?vel abrir o ?udio da aula.</string>
+    <string name="playback_error">N?o foi poss?vel reproduzir o ?udio da aula.</string>
+    <string name="playback_start_error">N?o foi poss?vel iniciar a reprodu??o. Tente novamente.</string>
+    <string name="notifications_denied">Permita notifica??es nas configura??es para ver a aula em reprodu??o.</string>
+</resources>
