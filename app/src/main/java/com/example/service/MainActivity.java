@@ -24,7 +24,6 @@ import androidx.core.content.ContextCompat;
 
 import com.google.android.material.card.MaterialCardView;
 
-/** Seleciona uma das aulas e acompanha a reprodução mantida pelo Service. */
 public class MainActivity extends AppCompatActivity {
 
     private static final int REQUEST_NOTIFICATIONS = 201;
